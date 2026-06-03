@@ -1,0 +1,18 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="31.784687">
+<testsuite name="task2.spec.js" timestamp="2026-05-27T13:01:44.824Z" hostname="chromium" tests="1" failures="0" skipped="0" time="24.404" errors="0">
+<testcase name="flipkart" classname="task2.spec.js" time="24.404">
+<system-out>
+<![CDATA[[
+  [32m'For You'[39m,       [32m'Fashion'[39m,
+  [32m'Mobiles'[39m,       [32m'Beauty'[39m,
+  [32m'Electronics'[39m,   [32m'Home'[39m,
+  [32m'Appliances'[39m,    [32m'Toys, baby..'[39m,
+  [32m'Food & Health'[39m, [32m'Auto Accessories'[39m,
+  [32m'2 Wheelers'[39m,    [32m'Sports & Fitness'[39m,
+  [32m'Books & Media'[39m, [32m'Furniture'[39m
+]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
